@@ -1,0 +1,8 @@
+{
+  "short_name": "Corner shop",
+  "name": "Corner shop",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1d3b2a",
+  "background_color": "#f4f1ea"
+}
